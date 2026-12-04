@@ -1,0 +1,969 @@
+# Triveni-waterproofing-solutions
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Triveni Traders | Waterproofing Services in Dehradun</title>
+
+  <meta name="description" content="Triveni Traders provides professional terrace, bathroom, roof, wall and APP membrane waterproofing services in Dehradun, Doiwala, Rishikesh and Haridwar.">
+  <meta name="keywords" content="waterproofing services Dehradun, terrace waterproofing, roof leakage solution, bathroom waterproofing, APP membrane waterproofing, waterproofing contractor Uttarakhand">
+
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#101e35">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #101e35;
+      --blue: #19365c;
+      --orange: #f28b26;
+      --light: #f5f7fa;
+      --text: #263449;
+      --muted: #69778a;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      background: white;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1180px;
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      background: var(--navy);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: var(--orange);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: var(--orange);
+    }
+
+    .menu-btn {
+      display: none;
+      background: transparent;
+      border: 0;
+      color: white;
+      font-size: 27px;
+    }
+
+    .nav-cta {
+      background: var(--orange);
+      padding: 11px 18px;
+      border-radius: 5px;
+      color: white !important;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 590px;
+      display: flex;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(10,24,45,.96), rgba(10,24,45,.65)),
+        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85') center/cover;
+    }
+
+    .hero-content {
+      max-width: 730px;
+      padding: 100px 0;
+    }
+
+    .eyebrow {
+      color: var(--orange);
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(36px, 6vw, 65px);
+      line-height: 1.12;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: var(--orange);
+    }
+
+    .hero p {
+      color: #d5dce6;
+      font-size: 17px;
+      max-width: 580px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 23px;
+      border-radius: 5px;
+      font-weight: 700;
+      margin: 5px 8px 5px 0;
+      transition: .2s;
+    }
+
+    .btn-orange {
+      background: var(--orange);
+      color: white;
+    }
+
+    .btn-outline {
+      border: 1px solid #ffffff80;
+      color: white;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    /* TRUST BAR */
+
+    .trust {
+      background: var(--orange);
+      color: white;
+      padding: 17px 0;
+      text-align: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(27px, 4vw, 39px);
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      max-width: 650px;
+      margin-bottom: 40px;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .center .section-subtitle {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ABOUT */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .about-image {
+      width: 100%;
+      min-height: 350px;
+      object-fit: cover;
+      border-radius: 9px;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      margin: 18px 0;
+    }
+
+    .check {
+      margin: 12px 0;
+      font-weight: 600;
+      color: var(--blue);
+    }
+
+    .check span {
+      color: var(--orange);
+      margin-right: 9px;
+    }
+
+    /* SERVICES */
+
+    .services {
+      background: var(--light);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: white;
+      border: 1px solid #e8edf2;
+      border-radius: 8px;
+      padding: 28px;
+      transition: .25s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px #142b4714;
+    }
+
+    .service-icon {
+      width: 49px;
+      height: 49px;
+      display: grid;
+      place-items: center;
+      background: #fff1e3;
+      border-radius: 7px;
+      font-size: 25px;
+      margin-bottom: 19px;
+    }
+
+    .service-card h3 {
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .service-card a {
+      color: #d76f12;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    /* PROCESS */
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .process-card {
+      border-left: 3px solid var(--orange);
+      padding: 15px 18px;
+    }
+
+    .process-card strong {
+      color: var(--orange);
+      font-size: 27px;
+    }
+
+    .process-card h3 {
+      color: var(--navy);
+      margin: 7px 0;
+    }
+
+    .process-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* CTA */
+
+    .cta {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(27px, 4vw, 40px);
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: #cbd5e1;
+      margin-bottom: 25px;
+    }
+
+    /* LOCATIONS */
+
+    .locations {
+      background: var(--light);
+      text-align: center;
+    }
+
+    .location-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .location-list span {
+      background: white;
+      border: 1px solid #e5eaf0;
+      padding: 12px 22px;
+      border-radius: 5px;
+      font-weight: 700;
+      color: var(--blue);
+    }
+
+    /* CONTACT */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-info p {
+      margin: 15px 0;
+      color: var(--muted);
+    }
+
+    .contact-info strong {
+      color: var(--navy);
+    }
+
+    .contact-form {
+      background: var(--light);
+      padding: 28px;
+      border-radius: 8px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #dce2ea;
+      border-radius: 5px;
+      margin-bottom: 13px;
+      font: inherit;
+      background: white;
+    }
+
+    .contact-form textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      width: 100%;
+      border: 0;
+      font-size: 15px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #091526;
+      color: white;
+      padding: 45px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+
+    footer p {
+      color: #aeb9c8;
+      font-size: 14px;
+      margin-top: 13px;
+    }
+
+    footer h3 {
+      margin-bottom: 12px;
+    }
+
+    footer a {
+      display: block;
+      color: #cbd5e1;
+      margin: 8px 0;
+      font-size: 14px;
+    }
+
+    .copyright {
+      border-top: 1px solid #ffffff20;
+      padding-top: 18px;
+      text-align: center;
+      font-size: 12px;
+      color: #aeb9c8;
+    }
+
+    /* WHATSAPP */
+
+    .whatsapp {
+      position: fixed;
+      bottom: 22px;
+      right: 20px;
+      background: #20bd68;
+      color: white;
+      width: 57px;
+      height: 57px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      font-size: 27px;
+      box-shadow: 0 5px 18px #0003;
+      z-index: 99;
+    }
+
+    @media(max-width:850px) {
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 22px 6%;
+        gap: 18px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(max-width:520px) {
+      .container {
+        width: 91%;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .hero {
+        min-height: 540px;
+      }
+
+      .hero-content {
+        padding: 80px 0;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .service-grid,
+      .process-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        padding: 23px;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "Triveni Traders",
+    "description": "Waterproofing services including terrace, bathroom, wall and APP membrane waterproofing.",
+    "telephone": "+91-7017787566",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Near HDFC Bank, Doiwala",
+      "addressLocality": "Dehradun",
+      "addressRegion": "Uttarakhand",
+      "postalCode": "248140",
+      "addressCountry": "IN"
+    },
+    "areaServed": [
+      "Dehradun",
+      "Doiwala",
+      "Rishikesh",
+      "Haridwar"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="#" class="logo">TRIVENI <span>TRADERS</span></a>
+
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" onclick="toggleMenu()">Home</a>
+      <a href="#about" onclick="toggleMenu()">About Us</a>
+      <a href="#services" onclick="toggleMenu()">Services</a>
+      <a href="#process" onclick="toggleMenu()">Our Process</a>
+      <a href="#contact" onclick="toggleMenu()">Contact</a>
+      <a class="nav-cta" href="tel:+917017787566">Call Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">Professional Waterproofing Solutions</div>
+
+        <h1>
+          Protect Your Property.<br>
+          <span>Stop Water Leakage.</span>
+        </h1>
+
+        <p>
+          Engineered Protection. Lasting Performance.
+          Professional terrace, bathroom, wall and roof
+          waterproofing solutions in Dehradun and Uttarakhand.
+        </p>
+
+        <a href="#contact" class="btn btn-orange">Get Free Consultation</a>
+        <a href="https://wa.me/917017787566" class="btn btn-outline">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    PROFESSIONAL APPLICATION &nbsp; | &nbsp;
+    QUALITY MATERIALS &nbsp; | &nbsp;
+    PROJECT-BASED SOLUTIONS
+  </div>
+
+  <section id="about">
+    <div class="container about-grid">
+
+      <img
+        class="about-image"
+        src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=85"
+        alt="Building construction and engineering"
+        loading="lazy"
+      >
+
+      <div class="about-content">
+        <div class="eyebrow">About Triveni Traders</div>
+
+        <h2 class="section-title">
+          Beyond Waterproofing.<br>
+          Complete Protection.
+        </h2>
+
+        <p>
+          Triveni Traders provides professional waterproofing
+          services for residential and commercial properties.
+          We focus on identifying the source of water leakage
+          and applying suitable waterproofing systems.
+        </p>
+
+        <p>
+          From terrace protection to bathroom treatment and
+          APP membrane applications, our approach combines
+          surface preparation, appropriate materials and
+          systematic application.
+        </p>
+
+        <div class="check"><span>✓</span> Site inspection and assessment</div>
+        <div class="check"><span>✓</span> Suitable waterproofing systems</div>
+        <div class="check"><span>✓</span> Professional application</div>
+        <div class="check"><span>✓</span> Residential and commercial projects</div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+
+      <div class="center">
+        <div class="eyebrow">What We Do</div>
+        <h2 class="section-title">Our Waterproofing Services</h2>
+        <p class="section-subtitle">
+          Waterproofing solutions selected according to
+          the surface condition, leakage problem and
+          project requirements.
+        </p>
+      </div>
+
+      <div class="service-grid">
+
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3>Terrace Waterproofing</h3>
+          <p>
+            Protection against rainwater penetration,
+            roof leakage and terrace seepage using
+            suitable coating and reinforcement systems.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🧱</div>
+          <h3>APP Membrane Waterproofing</h3>
+          <p>
+            Bituminous membrane application for
+            suitable terraces, roofs and other
+            specified waterproofing requirements.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🚿</div>
+          <h3>Bathroom Waterproofing</h3>
+          <p>
+            Waterproofing treatment for bathrooms,
+            wet areas and shower zones to help
+            prevent water seepage.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🏢</div>
+          <h3>External Wall Waterproofing</h3>
+          <p>
+            Treatment of external wall cracks,
+            rainwater penetration and dampness
+            using suitable protective coatings.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🏗️</div>
+          <h3>Basement Waterproofing</h3>
+          <p>
+            Waterproofing systems for basement
+            walls and foundations according to
+            site and water exposure conditions.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">↔️</div>
+          <h3>Expansion Joint Treatment</h3>
+          <p>
+            Joint sealing and waterproofing
+            treatments designed to accommodate
+            movement and reduce water ingress.
+          </p>
+          <a href="#contact">Enquire Now →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+
+      <div class="center">
+        <div class="eyebrow">Our Methodology</div>
+        <h2 class="section-title">How We Work</h2>
+        <p class="section-subtitle">
+          A systematic approach to every waterproofing project.
+        </p>
+      </div>
+
+      <div class="process-grid">
+
+        <div class="process-card">
+          <strong>01</strong>
+          <h3>Inspection</h3>
+          <p>Assess the site, surface condition and source of leakage.</p>
+        </div>
+
+        <div class="process-card">
+          <strong>02</strong>
+          <h3>Preparation</h3>
+          <p>Clean the surface, repair defects and prepare the substrate.</p>
+        </div>
+
+        <div class="process-card">
+          <strong>03</strong>
+          <h3>Application</h3>
+          <p>Apply the selected waterproofing system as specified.</p>
+        </div>
+
+        <div class="process-card">
+          <strong>04</strong>
+          <h3>Quality Check</h3>
+          <p>Inspect the completed work and conduct appropriate testing.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <div class="eyebrow">Need Waterproofing Assistance?</div>
+      <h2>Let's Protect Your Property.</h2>
+      <p>
+        Contact our team for a site inspection
+        and suitable waterproofing recommendations.
+      </p>
+      <a href="tel:+917017787566" class="btn btn-orange">Call 7017787566</a>
+      <a href="https://wa.me/917017787566" class="btn btn-outline">WhatsApp Enquiry</a>
+    </div>
+  </section>
+
+  <section class="locations">
+    <div class="container">
+      <div class="eyebrow">Our Service Areas</div>
+      <h2 class="section-title">Serving Uttarakhand</h2>
+      <p class="section-subtitle">
+        Contact us for waterproofing projects in the following areas.
+      </p>
+
+      <div class="location-list">
+        <span>Dehradun</span>
+        <span>Doiwala</span>
+        <span>Rishikesh</span>
+        <span>Haridwar</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+
+      <div class="center">
+        <div class="eyebrow">Get In Touch</div>
+        <h2 class="section-title">Request a Waterproofing Consultation</h2>
+        <p class="section-subtitle">
+          Tell us about your leakage problem.
+          Our team will get in touch with you.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <h2 class="section-title">Contact Information</h2>
+
+          <p><strong>Business:</strong><br>Triveni Traders</p>
+
+          <p><strong>Phone:</strong><br>
+            <a href="tel:+917017787566">+91 7017787566</a>
+          </p>
+
+          <p><strong>Location:</strong><br>
+            Near HDFC Bank, Doiwala,<br>
+            Dehradun, Uttarakhand 248140
+          </p>
+
+          <p><strong>Tagline:</strong><br>
+            Engineered Protection. Lasting Performance.
+          </p>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Triveni+Traders+Doiwala+Dehradun"
+             target="_blank" rel="noopener" class="btn btn-orange">
+            Find Our Location
+          </a>
+        </div>
+
+        <form class="contact-form" onsubmit="sendWhatsApp(event)">
+
+          <input type="text" id="name" placeholder="Your Name" required>
+
+          <input type="tel" id="phone" placeholder="Your Mobile Number"
+                 pattern="[0-9]{10}" maxlength="10" required>
+
+          <select id="service" required
+                  style="width:100%;padding:14px;border:1px solid #dce2ea;border-radius:5px;margin-bottom:13px;background:white;font:inherit;">
+            <option value="">Select Service</option>
+            <option>Terrace Waterproofing</option>
+            <option>APP Membrane Waterproofing</option>
+            <option>Bathroom Waterproofing</option>
+            <option>External Wall Waterproofing</option>
+            <option>Basement Waterproofing</option>
+            <option>Expansion Joint Treatment</option>
+            <option>Other</option>
+          </select>
+
+          <textarea id="message" placeholder="Describe your leakage problem"></textarea>
+
+          <button type="submit" class="btn btn-orange">
+            Send Enquiry on WhatsApp
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <div class="logo">TRIVENI <span>TRADERS</span></div>
+        <p>
+          Engineered Protection. Lasting Performance.
+          Professional waterproofing solutions in Dehradun
+          and surrounding areas.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <a href="tel:+917017787566">7017787566</a>
+        <a href="https://wa.me/917017787566">WhatsApp</a>
+        <a href="#contact">Doiwala, Dehradun</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Triveni Traders. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917017787566"
+   target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+  }
+
+  function sendWhatsApp(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const service = document.getElementById("service").value;
+    const message = document.getElementById("message").value.trim();
+
+    const text =
+      "New Website Enquiry - Triveni Traders\n\n" +
+      "Name: " + name + "\n" +
+      "Phone: " + phone + "\n" +
+      "Service: " + service + "\n" +
+      "Problem: " + message;
+
+    window.open(
+      "https://wa.me/917017787566?text=" + encodeURIComponent(text),
+      "_blank"
+    );
+  }
+
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
